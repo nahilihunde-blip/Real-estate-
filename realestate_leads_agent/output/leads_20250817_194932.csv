@@ -1,0 +1,2 @@
+score,reasons,listing_id,data_source,address,city,state,postal_code,list_price,original_list_price,living_area_sqft,property_type,status,dom,url
+63.0,"DOM >= 60; >=15% price reduction; Multiple price reductions; Keywords: as-is, cash only, investor, needs work; Favorable status",1001,csv,123 Fixer St,Phoenix,AZ,85008,240000.0,300000.0,1200.0,Single Family Residence,Active,75,https://example.com/1001
