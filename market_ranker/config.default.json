@@ -1,0 +1,12 @@
+{
+  "features": [
+    { "name": "job_growth", "weight": 0.20, "direction": 1 },
+    { "name": "population_growth", "weight": 0.20, "direction": 1 },
+    { "name": "median_income_growth", "weight": 0.15, "direction": 1 },
+    { "name": "housing_supply_growth", "weight": 0.10, "direction": 1 },
+    { "name": "unemployment_rate", "weight": 0.10, "direction": -1 },
+    { "name": "price_to_income", "weight": 0.10, "direction": -1 },
+    { "name": "rent_to_price", "weight": 0.10, "direction": 1 },
+    { "name": "capex_to_rent", "weight": 0.05, "direction": -1 }
+  ]
+}
